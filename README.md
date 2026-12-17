@@ -54,6 +54,7 @@ and our Artificial Intelligence transforms your words into art.
 - [Runway](https://runwayml.com/) - Advancing creativity
 with artificial intelligence.
 - [Luma](https://lumalabs.ai/) - Capture in lifelike 3D Unmatched photorealism, reflections, and details. The future of VFX is now, for everyone!
+- [SpokesX](https://www.spokesx.com/) - AI spokesperson video creation workspace with reusable AI actors, brand context, review workflows, and free browser video planning tools.
 
 # Generates Music
 - [Soundraw](https://soundraw.io/) - Royalty-free music, AI generated for you.
