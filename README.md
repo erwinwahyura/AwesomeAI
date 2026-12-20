@@ -25,6 +25,7 @@
 # From Research To Result Reports
 - [Manus](https://manus.im/) - Manus is a general AI agent that bridges minds and actions: it doesn't just think, it delivers results. Manus excels at various tasks in work and life, getting everything done while you rest.
 - [Pulse](https://pulsecorp.co) - AI-moderated market research platform that runs customer interviews at scale.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 # Writes Anything
 - [WriteSonic](https://writesonic.com/) - Best AI Writer for Creating
