@@ -82,6 +82,7 @@ AI enabled, real people's voices
 # Edit Videos
 - [Pictory](https://pictory.ai/) - Automatically create short, highly-sharable branded videos from your long form content.
 - [videos.social](https://videos.social/?utm_source=erwinwahyura-awesomeai&utm_medium=directory&utm_campaign=listing-wave-d) - Turn blogs, PDFs, and prompts into editable faceless videos.
+- [Vidmoat](https://vidmoat.com/?utm_source=erwinwahyura-awesomeai&utm_medium=directories-bot&utm_campaign=2026-12-16-pm) - Describe the video you want and an AI agent edits your footage on a timeline you can still change by hand.
 
 # Summarize Notes
 - [WordTune](https://www.wordtune.com/) - Your thoughts in words
