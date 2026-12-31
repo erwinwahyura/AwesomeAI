@@ -26,6 +26,7 @@
 - [Manus](https://manus.im/) - Manus is a general AI agent that bridges minds and actions: it doesn't just think, it delivers results. Manus excels at various tasks in work and life, getting everything done while you rest.
 - [Pulse](https://pulsecorp.co) - AI-moderated market research platform that runs customer interviews at scale.
 - [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open 15-language health directory with 5 installable SKILL.md agent skills, zero-auth Remote MCP server (https://healthvietnam.com/mcp), and 16 core (41 total) browser-private clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, SI lab units); informational, non-diagnostic (CC BY 4.0).
 
 # Writes Anything
 - [WriteSonic](https://writesonic.com/) - Best AI Writer for Creating
@@ -55,6 +56,7 @@ and our Artificial Intelligence transforms your words into art.
 - [Runway](https://runwayml.com/) - Advancing creativity
 with artificial intelligence.
 - [Luma](https://lumalabs.ai/) - Capture in lifelike 3D Unmatched photorealism, reflections, and details. The future of VFX is now, for everyone!
+- [SpokesX](https://www.spokesx.com/) - AI spokesperson video creation workspace with reusable AI actors, brand context, review workflows, and free browser video planning tools.
 
 # Generates Music
 - [Soundraw](https://soundraw.io/) - Royalty-free music, AI generated for you.
@@ -81,6 +83,7 @@ AI enabled, real people's voices
 # Edit Videos
 - [Pictory](https://pictory.ai/) - Automatically create short, highly-sharable branded videos from your long form content.
 - [videos.social](https://videos.social/?utm_source=erwinwahyura-awesomeai&utm_medium=directory&utm_campaign=listing-wave-d) - Turn blogs, PDFs, and prompts into editable faceless videos.
+- [Vidmoat](https://vidmoat.com/?utm_source=erwinwahyura-awesomeai&utm_medium=directories-bot&utm_campaign=2026-12-16-pm) - Describe the video you want and an AI agent edits your footage on a timeline you can still change by hand.
 
 # Summarize Notes
 - [WordTune](https://www.wordtune.com/) - Your thoughts in words
