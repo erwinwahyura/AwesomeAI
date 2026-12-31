@@ -25,6 +25,7 @@
 # From Research To Result Reports
 - [Manus](https://manus.im/) - Manus is a general AI agent that bridges minds and actions: it doesn't just think, it delivers results. Manus excels at various tasks in work and life, getting everything done while you rest.
 - [Pulse](https://pulsecorp.co) - AI-moderated market research platform that runs customer interviews at scale.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open 15-language health directory with 5 installable SKILL.md agent skills, zero-auth Remote MCP server (https://healthvietnam.com/mcp), and 16 core (41 total) browser-private clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, SI lab units); informational, non-diagnostic (CC BY 4.0).
 
 # Writes Anything
