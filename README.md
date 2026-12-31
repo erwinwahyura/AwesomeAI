@@ -10,6 +10,7 @@
 - [ENRIE](https://yiyan.baidu.com/) - Baidu's New Generation Native Multimodal Foundation Model.
 - [Bolt New](https://bolt.new/) - Create stunning apps & websites by chatting with AI.
 - [Lovable](https://lovable.dev/) - Create apps and websites by chatting with AI
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat, no sign-up needed. Free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, SebImage image generation, API with tools and reasoning supported. All models trained by Seb AI Inc.
 - [v0.dev](https://v0.app/) - Prompt. Refine. Ship. Build real, working software just by describing it
 
 # Website Build and Designed
